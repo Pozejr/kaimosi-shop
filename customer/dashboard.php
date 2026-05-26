@@ -384,7 +384,7 @@ body{
 
         <h2 class="fw-bold">
             Welcome back,
-            <?= htmlspecialchars($customer['name']); ?> 👋
+            <?= htmlspecialchars($customer['name']); ?>
         </h2>
 
         <p class="text-muted">
